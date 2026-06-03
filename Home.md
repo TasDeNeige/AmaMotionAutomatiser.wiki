@@ -16,22 +16,22 @@
 - [How to use](#Introduction-HowToUse)
 
 ### Animations
-- [Move](#Animations-Move)
-- [Move UI](#Animations-MoveUI)
-- [Rotate](#Animations-Rotate)
-- [Scale](#Animations-Scale)
-- [Fade](#Animations-Fade)
-- [Shake](#Animations-Shake)
+- [Move](https://github.com/TasDeNeige/AmaMotionAutomatiser/wiki/Animations#Move)
+- [Move UI](https://github.com/TasDeNeige/AmaMotionAutomatiser/wiki/Animations#Move-UI)
+- [Rotate](https://github.com/TasDeNeige/AmaMotionAutomatiser/wiki/Animations#Rotate)
+- [Scale](https://github.com/TasDeNeige/AmaMotionAutomatiser/wiki/Animations#Scale)
+- [Fade](https://github.com/TasDeNeige/AmaMotionAutomatiser/wiki/Animations#Fade)
+- [Shake](https://github.com/TasDeNeige/AmaMotionAutomatiser/wiki/Animations#Shake)
 
 ### Miscellaneous
-- [Set Curve](#Misc-SetCurve)
-- [Snap to end value](#Misc-SnapEndValue)
-- [On Start](#Misc-OnStart)
-- [On End](#Misc-OnEnd)
-- [From](#Misc-From)
-- [Set Delay](#Misc-SetDelay)
-- [Stop MA](#Misc-StopMA)
-- [Stop All](#Misc-StopAll)
+- [Set Curve](https://github.com/TasDeNeige/AmaMotionAutomatiser/wiki/Miscellaneous#Set-Curve)
+- [Snap to end value](https://github.com/TasDeNeige/AmaMotionAutomatiser/wiki/Miscellaneous#Snap-To-End-Value)
+- [On Start](https://github.com/TasDeNeige/AmaMotionAutomatiser/wiki/Miscellaneous#On-Start)
+- [On End](https://github.com/TasDeNeige/AmaMotionAutomatiser/wiki/Miscellaneous#On-End)
+- [From](https://github.com/TasDeNeige/AmaMotionAutomatiser/wiki/Miscellaneous#From)
+- [Set Delay](https://github.com/TasDeNeige/AmaMotionAutomatiser/wiki/Miscellaneous#Set-Delay)
+- [Stop MA](https://github.com/TasDeNeige/AmaMotionAutomatiser/wiki/Miscellaneous#Stop-MA)
+- [Stop All](https://github.com/TasDeNeige/AmaMotionAutomatiser/wiki/Miscellaneous#Stop-All)
 
 <br><br><br><br>
 
