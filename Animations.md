@@ -1,4 +1,3 @@
-# Animations
 <a name="Animations-Move"></a>
 ## Move  
 
