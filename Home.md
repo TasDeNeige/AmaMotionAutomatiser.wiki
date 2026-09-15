@@ -6,7 +6,7 @@
 
 <a name="Download"></a>
 # [Download (Unity Package)](https://raw.github.com/TasDeNeige/AmaMotionAutomatiser/main/AmaMotionAutomatiser.unitypackage)
-*This version was made for Unity 6*
+*This version was made primarily for Unity 6, but also works with older versions (such as Unity 2022).*
 <br>
 
 # Guide Overview
